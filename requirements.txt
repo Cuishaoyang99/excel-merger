@@ -1,0 +1,13 @@
+# Excel 合并工具 - 依赖包列表
+# 用于运行和打包 exe 文件
+
+# Excel 处理核心库
+pandas>=1.5.0          # 数据处理和 DataFrame 操作
+openpyxl>=3.0.0        # 支持 .xlsx 格式的读写（必需）
+xlsxwriter>=3.0.0      # 大表 .xlsx 写出通常比 openpyxl 更快（推荐安装）
+xlrd>=2.0.0            # 支持旧版 .xls 格式读取
+
+# Tkinter 通常内置于 Python，无需单独安装
+
+# 可选增强包（非必需但推荐）
+pywin32>=305           # Windows 系统功能支持（可选）
